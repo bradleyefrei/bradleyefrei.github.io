@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bradley Gomis Obega — Étudiant BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Bradley Gomis Obega, étudiant en BTS SIO (option SISR) en alternance chez Groupe JJA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <span class="logo"><a href="index.html">Bradley<span class="accent">.</span></a></span>
+
+      <!-- Bouton hamburger, visible seulement sur mobile (voir style.css) -->
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav">
+        <a href="#about">À propos</a>
+        <a href="#experience">Expérience</a>
+        <a href="#formations">Formations</a>
+        <a href="projets.html" target="_blank" rel="noopener">Projets</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <svg class="hero-network" viewBox="0 0 600 400" aria-hidden="true">
+      <line x1="80" y1="90" x2="220" y2="60" />
+      <line x1="220" y1="60" x2="360" y2="120" />
+      <line x1="220" y1="60" x2="150" y2="200" />
+      <line x1="360" y1="120" x2="500" y2="80" />
+      <line x1="360" y1="120" x2="420" y2="250" />
+      <line x1="150" y1="200" x2="60" y2="300" />
+      <line x1="150" y1="200" x2="290" y2="290" />
+      <line x1="420" y1="250" x2="290" y2="290" />
+      <line x1="420" y1="250" x2="540" y2="330" />
+      <circle class="node" cx="80" cy="90" r="5" />
+      <circle class="node" cx="220" cy="60" r="6" />
+      <circle class="node" cx="360" cy="120" r="5" />
+      <circle class="node" cx="150" cy="200" r="6" />
+      <circle class="node" cx="500" cy="80" r="4" />
+      <circle class="node" cx="420" cy="250" r="6" />
+      <circle class="node" cx="60" cy="300" r="4" />
+      <circle class="node" cx="290" cy="290" r="5" />
+      <circle class="node" cx="540" cy="330" r="4" />
+    </svg>
+
+    <div class="wrap">
+      <p class="eyebrow">BTS SIO · Option SISR</p>
+      <h1>Bradley Gomis Obega</h1>
+      <p class="hero-role">Alternant chez Groupe JJA</p>
+      <p class="hero-desc">
+        Titulaire d'un bac STI2D, je me forme aujourd'hui aux systèmes, aux
+        réseaux et à l'infrastructure informatique afin d'obtenir mon BTS SIO en
+        alternance.
+      </p>
+      <div class="hero-actions">
+        <a href="projets.html" class="btn btn-primary" target="_blank" rel="noopener">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section" data-reveal>
+    <div class="wrap">
+      <h2><span class="tag">01</span> À propos</h2>
+      <div class="about-grid">
+        <p>
+          Actuellement en BTS SIO, option SISR (Solutions d'Infrastructure,
+          Systèmes et Réseaux), je me forme en alternance chez Groupe JJA.
+          J'aime comprendre comment un système fonctionne de bout en bout :
+          des serveurs et du réseau jusqu'à l'expérience de l'utilisateur.
+        </p>
+        <ul class="about-facts">
+          <li><strong>Formation :</strong> BTS SIO, option SISR — Efrei / CFA AFIA</li>
+          <li><strong>Alternance :</strong> Groupe JJA</li>
+          <li><strong>Basé à :</strong> Chatou / Poissy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPÉRIENCE ===== -->
+  <section id="experience" class="section section-alt" data-reveal>
+    <div class="wrap">
+      <h2><span class="tag">02</span> Expérience</h2>
+
+      <div class="experience-list">
+
+        <article class="experience-item">
+          <div class="experience-head">
+            <h3>Stage d'observation</h3>
+            <span class="experience-date">Déc. 2023</span>
+          </div>
+          <p class="experience-org">ONE OPERATEUR — Bois-Guillaume (76)</p>
+          <ul>
+            <li>Préparation et configuration d'ordinateurs, gestion des différents branchements</li>
+            <li>Extraction de la carte mémoire d'un ordinateur défectueux pour sauvegarder les fichiers sur OneDrive</li>
+            <li>Configuration de serveurs à partir d'une clé bootable ISO</li>
+          </ul>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-head">
+            <h3>Job d'été</h3>
+            <span class="experience-date">Juil.–Août 2026</span>
+          </div>
+          <p class="experience-org">ADEF Habitat</p>
+          <ul>
+            <li>Gestion et comptabilisation des paiements de loyers, réalisation des états des lieux de sortie</li>
+            <li>Gestion des demandes et réclamations, saisies dans le logiciel métier, archivage de documents</li>
+          </ul>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-head">
+            <h3>Conseiller municipal des jeunes</h3>
+            <span class="experience-date">2017–2019, 2023–2024</span>
+          </div>
+          <p class="experience-org">Mairies d'Achères et de Bonnières-sur-Seine</p>
+          <ul>
+            <li>Représentation des élèves lors des conseils municipaux</li>
+            <li>Participation à des actions pour améliorer la vie des jeunes dans la commune</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FORMATIONS (frise chronologique) ===== -->
+  <section id="formations" class="section" data-reveal>
+    <div class="wrap">
+      <h2><span class="tag">03</span> Formations</h2>
+
+      <!-- Pour ajouter une étape : copier un bloc <li>, changer --i (ordre d'apparition)
+           et les textes. Ajouter la classe "is-current" sur la formation en cours. -->
+      <ol class="timeline">
+
+        <li class="timeline-item" style="--i:0">
+          <span class="timeline-date">2023</span>
+          <h3>Brevet des collèges — mention bien</h3>
+          <p class="timeline-org">Collège Privé Saint Louis - Bonnières sur seine</p>
+        </li>
+
+        <li class="timeline-item" style="--i:1">
+          <span class="timeline-date">2023 – 2024</span>
+          <h3>Seconde générale</h3>
+          <p class="timeline-org">Lycée Alain — Le Vésinet</p>
+        </li>
+
+        <li class="timeline-item" style="--i:2">
+          <span class="timeline-date">2024 – 2026</span>
+          <h3>Baccalauréat STI2D - mention assez bien</h3>
+          <p class="timeline-org">Lycée Les Pierres Vives - Carrières sur seine</p>
+        </li>
+
+        <li class="timeline-item is-current" style="--i:3">
+          <span class="timeline-date">2026 – 2028</span>
+          <h3>BTS SIO option SISR <span class="timeline-badge">En cours</span></h3>
+          <p class="timeline-org">Efrei Villejuif / CFA AFIA — en alternance chez Groupe JJA</p>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section" data-reveal>
+    <div class="wrap">
+      <h2><span class="tag">04</span> Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Développement</h3>
+          <p>Programmation d'applications avec LiveCode (cours en ligne et en visio)</p>
+          <p>Langages de programmation : Python, JavaScript, un peu de C++, HTML et CSS</p>
+        </div>
+        <div class="skill-group">
+          <h3>Outils</h3>
+          <p>Pack Office, GitHub, Cisco Packet Tracer, Active Directory, JIRA, VMware, GLPI, Service Now  et Actived Directory</p>
+        </div>
+        <div class="skill-group">
+          <h3>Langues</h3>
+          <p>Français (natif),<br>
+	     Anglais (intermédiaire),<br>
+	     Espagnol (intermédiaire)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section-alt" data-reveal>
+    <div class="wrap contact-wrap">
+      <h2><span class="tag">05</span> Contact</h2>
+      <p>Une question, une proposition de stage ou d'alternance ? Écris-moi.</p>
+
+      <!-- Boutons alignés en grille (3 colonnes, puis 2, puis 1 sur mobile) -->
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:bradley-gomis@hotmail.com">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
+          </span>
+          bradley-gomis@hotmail.com
+        </a>
+
+        <a class="contact-link" href="tel:+33699257286">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3.5h4l1.8 4.8-2.4 1.8a13.5 13.5 0 0 0 6 6l1.8-2.4 4.8 1.8v4a2 2 0 0 1-2.2 2A17 17 0 0 1 2.5 5.7a2 2 0 0 1 2-2.2z"/></svg>
+          </span>
+          06 99 25 72 86
+        </a>
+
+        <a class="contact-link" href="https://github.com/bradleyefrei" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5A10.5 10.5 0 0 0 1.5 12c0 4.66 3.02 8.61 7.22 10.01.53.1.72-.23.72-.51v-1.99c-2.94.64-3.56-1.24-3.56-1.24-.48-1.22-1.18-1.55-1.18-1.55-.96-.66.07-.64.07-.64 1.07.07 1.63 1.1 1.63 1.1.94 1.62 2.47 1.15 3.08.88.1-.68.37-1.15.67-1.42-2.35-.27-4.82-1.17-4.82-5.22 0-1.15.41-2.09 1.09-2.83-.11-.27-.47-1.36.1-2.83 0 0 .89-.28 2.92 1.08a10.1 10.1 0 0 1 5.32 0c2.03-1.36 2.92-1.08 2.92-1.08.57 1.47.21 2.56.1 2.83.68.74 1.09 1.68 1.09 2.83 0 4.06-2.48 4.95-4.84 5.21.38.33.72.97.72 1.96v2.9c0 .28.19.62.73.51A10.5 10.5 0 0 0 22.5 12 10.5 10.5 0 0 0 12 1.5z"/></svg>
+          </span>
+          GitHub
+        </a>
+
+        <a class="contact-link" href="https://efrei365net-my.sharepoint.com/:b:/r/personal/bradley_gomis-obega_efrei_net/Documents/Bureau/Portfolio/CV%20+%20Lettre%20de%20motivation/CV%20Bradley%20Gomis%20Obega.pdf?d=wcba1b5decaf74438b10e8bcb7fd4e761&csf=1&web=1&e=qRTfFg" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 16.5h6M9 9.5h2"/></svg>
+          </span>
+          Voir mon CV
+        </a>
+
+        <a class="contact-link" href="https://www.linkedin.com/in/bradley-gomis-obega-b166533a5/" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </span>
+          LinkedIn
+        </a>
+
+        <a class="contact-link" href="https://efrei365net-my.sharepoint.com/:x:/r/personal/bradley_gomis-obega_efrei_net/Documents/Tableau-Bradley%20GOMIS%20OBEGA%20(1).xlsx?d=w10acd5d057f841998bfaa3986850c4bd&csf=1&web=1&e=EjdQUg" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 16.5h6M9 9.5h2"/></svg>
+          </span>
+          Voir mon ETS
+        </a>
+      </div>
+
+      <button class="btn btn-ghost copy-btn" id="copyEmailBtn" data-email="bradley-gomis@hotmail.com">
+        Copier mon email
+      </button>
+      <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+      <a href="mention-legales.html">Mentions Legales et RGPD</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USB-Trace — Bradley Gomis Obega</title>
+  <meta name="description" content="Présentation du projet USB-Trace de Bradley Gomis Obega, étudiant en BTS SIO SISR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Bradley<span class="accent">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav">
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#experience">Expérience</a>
+        <a href="index.html#formations">Formations</a>
+        <a href="projets.html">Projets</a>
+        <a href="index.html#skills">Compétences</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section project-detail">
+    <div class="wrap">
+      <a class="back-link" href="projets.html">Retour aux projets</a>
+<br>
+      <h1>USB-Trace</h1>
+      <p class="project-stack">PYTHON · FASTAPI · SQLITE · WMI · JAVASCRIPT · NTFY</p>
+
+      <h2>Présentation</h2>
+      <p>
+        USB-Trace est un projet personnel développé dans le cadre de mon
+        parcours en BTS. L'objectif est la détection et le suivi des périphériques USB connectés à un ordinateur, tout en proposant des notifications et une fonction de retrait sécurisé.
+      </p>
+
+      <h2>Objectifs</h2>
+      <ul>
+        L'objectif est de détecter les périphériques USB connectés et déconnectés. et de récupérer les informations utiles sur les périphériques détectés. Il doit également enregistrer les événements dans une base de données SQLite. A chaque connexion on peux forcer le retrait sécurisé de la clé USB branchés et ensuite je reçois une notification de débranchement sur mon téléphone.
+      </ul>
+
+      <h2>Architecture technique</h2>
+      <p>
+        Le programme utilise Python et FastAPI pour exposer les fonctionnalités
+        de l'application. J'ai utilisé différents outils comme :
+	<li>WMI qui sert à détecter les périphériques USB</li>
+        <li>SQLite permet de stocker les événements</li>
+	 L'interface repose sur HTML, CSS et JavaScript, tandis que ntfy est utilisé pour 	transmettre des notifications au téléphone.
+      </p>
+
+      <h2>Réalisations et tests</h2>
+      <ul>
+        J'ai testé la détection de ma clé USB avec récupération de sa lettre de lecteur. Et 	j'ai eu une réponse de l'API de détection vérifiée dans mon application mobile. 	Ensuite dans l'interface d'USB-Tracer j'ai fait une demande de retrait sécurisé 	qui à été acceptée par Windows lors du test réalisé et j'ai également réçu une 	notification confirmée sur mon téléphone.
+      </ul>
+      <p>
+        Ces résultats correspondent aux essais réalisés pendant le développement.
+        D'autres scénarios doivent encore être testés pour confirmer la fiabilité
+        du fonctionnement dans différentes situations notamment si cela fonctionne sur 	Linux ou MacOS qui fait partie des améliorations que j'envisage de faire pour 	rendre mon application plus utilisable.
+      </p>
+
+      <h2>Améliorations envisagées</h2>
+      <ul>
+	J'envisage de faire quelque améliorations comme les mise à jour que chaque application fait. J'ai quelques petites idées 
+        <li>Tester plusieurs périphériques et les cas où Windows refuse l'éjection.</li>
+        <li>Vérifier la fiabilité de l'historique des événements enregistrés.</li>
+        <li>Améliorer la gestion des erreurs et la sécurité de l'API.</li>
+        <li>Étudier la compatibilité avec Linux et macOS.</li>
+      </ul>
+
+      <h2>Compétences mobilisées</h2>
+      <p>
+        J'ai développé avec Python, j'ai créé une API, j'ai fait la gestion d'une base de 	données, supervision de périphériques, diagnostic, tests fonctionnels et prise
+        en compte de la sécurité des systèmes.
+      </p>
+
+      <a class="back-link" href="projets.html">← Retour aux projets</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

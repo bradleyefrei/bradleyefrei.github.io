@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet 1 — Bradley Gomis Obega</title>
+  <meta name="description" content="Détail du projet 1 du portfolio de Bradley Gomis Obega.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Bradley<span class="accent">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav">
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#experience">Expérience</a>
+        <a href="index.html#formations">Formations</a>
+        <a href="projets.html">Projets</a>
+        <a href="index.html#skills">Compétences</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section project-detail">
+    <div class="wrap">
+      <a class="back-link" href="projets.html">Retour aux projets</a>
+<br>
+      <h1>Projet 1</h1>
+      <p class="project-stack">GLPI</p>
+
+      <h2>Contexte</h2>
+      <p>
+        Dans le cadre de mon BTS SIO option SISR, j'ai utilisé un GLPI qui est une solution libre de gestion de parc informatique et de support utilisateur. Dans une organisation, le matériel et les demandes d'assistance sont souvent suivis de manière dispersée, ce qui rend difficile de savoir quels équipements sont en service et où en sont les incidents. L'objectif de cet outil était de centraliser ces informations : recenser le matériel, créer des comptes utilisateurs et traiter les demandes sous forme de tickets, avec un suivi clair de chaque incident, de sa prise en charge jusqu'à sa résolution.
+      </p>
+
+      <h2>Réalisation</h2>
+      <p>
+        Dans mon entreprise, nous avons une plateforme Jira connectée à un service desk. Les collaborateurs y créent leurs tickets, qui nous sont envoyés directement avec un délai, un objet, les différentes étapes de résolution et le nom de la personne à qui le ticket est assigné.
+      </p>
+      <p>
+        Par exemple, pour l'arrivée d'un nouveau collaborateur ou d'une nouvelle collaboratrice, un ticket nous donne : son nom, son prénom, sa date d'arrivée, son statut (interne ou externe), sa société, son service, sa fonction, sa localisation, son profil référent (dont on copie les accès pour lui accorder les mêmes), son responsable hiérarchique et la photo utilisée pour créer son badge.
+      </p>
+      <p>
+        On nous indique ensuite ce qu'il faut préparer pour son arrivée : sa machine, la création de sa ligne téléphonique si besoin, ses accès utilisateur dans l'AD (Active Directory) et ses accès applicatifs. À chaque tâche terminée, on remplit les commentaires dans l'onglet correspondant, pour garder un suivi en cas de départ ou pour savoir quel PC lui a été attribué.
+      </p>
+
+      <h2>Résultat</h2>
+      <p>
+        Grâce à ce fonctionnement, chaque arrivée est traitée à partir d'un ticket unique qui regroupe toutes les informations utiles : le poste de travail, les accès Active Directory et les accès applicatifs sont préparés avant la date d'arrivée du collaborateur. Les commentaires renseignés à chaque tâche garantissent un suivi fiable : on sait à tout moment quel matériel a été attribué à qui, et les accès peuvent être retrouvés et retirés facilement lors d'un départ.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+      <a class="footer-link" href="mention-legales.html">Mentions légales et RGPD</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
