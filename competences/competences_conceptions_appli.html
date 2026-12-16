@@ -1,112 +1,99 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Conception et développement d'applications — Bradley Gomis Obega</title>
-  <meta name="description" content="Compétences de Bradley Gomis Obega en BTS SIO : Conception et développement d'applications.">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conception et développement d'applications — Bradley Gomis Obega</title>
+    <meta name="description" content="Compétences de Bradley Gomis Obega en BTS SIO : Conception et développement d'applications.">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="logo" href="../index.html">Bradley<span class="accent">.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span> <span class="sr-only">Menu</span></button>
+            <nav id="primaryNav" class="primary-nav">
+                <a href="../index.html#about">À propos</a>
+                <a href="../index.html#experience">Expérience</a>
+                <a href="../index.html#formations">Formations</a>
+                <a href="../projets.html">Projets</a>
+                <a href="../competences.html" aria-current="page">Compétences</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="../index.html">Bradley<span class="accent">.</span></a>
+    <main class="section project-detail">
+        <div class="wrap">
+            <a class="back-link" href="../competences.html">Retour aux compétences</a>
+            <br>
+            <h1>Conception et développement d'applications</h1>
+            <p class="project-stack">Bloc 2 · Option SLAM</p>
+            <p class="skill-intro">Cliquez sur une compétence pour dérouler la liste de ce que je dois savoir faire.</p>
+            <p class="skill-intro legal-block">Ce bloc appartient à l'autre option du BTS SIO, SLAM. Je m'y intéresse en complément de mon option SISR, par exemple avec mon projet personnel <a href="../projet-4.html">USB-Trace</a>.</p>
+            <!-- Statut : data-statut="en-cours", "fait" ou "a-venir" -->
+            <div class="skill-cards">
+                <details class="project-card skill-card">
+                    <summary>
+                        <span class="project-title">Concevoir et développer une solution applicative</span>
+                        <span class="skill-count"></span>
+                    </summary>
+                    <ul class="skill-list">
+                        <li data-statut="en-cours">Analyser un besoin exprimé et son contexte juridique</li>
+                        <li data-statut="en-cours">Participer à la conception de l'architecture d'une solution applicative</li>
+                        <li data-statut="en-cours">Modéliser une solution applicative</li>
+                        <li data-statut="en-cours">Exploiter les ressources du cadre applicatif (framework)</li>
+                        <li data-statut="en-cours">Identifier, développer, utiliser ou adapter des composants logiciels</li>
+                        <li data-statut="en-cours">Exploiter les technologies Web pour mettre en œuvre les échanges entre applications, y compris de mobilité</li>
+                        <li data-statut="en-cours">Utiliser des composants d'accès aux données</li>
+                        <li data-statut="en-cours">Intégrer en continu les versions d'une solution applicative</li>
+                        <li data-statut="en-cours">Réaliser les tests nécessaires à la validation ou à la mise en production d'éléments adaptés ou développés</li>
+                        <li data-statut="en-cours">Rédiger des documentations technique et d'utilisation d'une solution applicative</li>
+                        <li data-statut="en-cours">Exploiter les fonctionnalités d'un environnement de développement et de tests</li>
+                    </ul>
+                </details>
 
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
-        <span></span><span></span><span></span>
-        <span class="sr-only">Menu</span>
-      </button>
+                <details class="project-card skill-card">
+                    <summary>
+                        <span class="project-title">Assurer la maintenance corrective ou évolutive d'une solution applicative</span>
+                        <span class="skill-count"></span>
+                    </summary>
+                    <ul class="skill-list">
+                        <li data-statut="en-cours">Recueillir, analyser et mettre à jour les informations sur une version d'une solution applicative</li>
+                        <li data-statut="en-cours">Évaluer la qualité d'une solution applicative</li>
+                        <li data-statut="en-cours">Analyser et corriger un dysfonctionnement</li>
+                        <li data-statut="en-cours">Mettre à jour des documentations technique et d'utilisation d'une solution applicative</li>
+                        <li data-statut="en-cours">Élaborer et réaliser les tests des éléments mis à jour</li>
+                    </ul>
+                </details>
 
-      <nav id="primaryNav" class="primary-nav">
-        <a href="../index.html#about">À propos</a>
-        <a href="../index.html#experience">Expérience</a>
-        <a href="../index.html#formations">Formations</a>
-        <a href="../projets.html">Projets</a>
-        <a href="../competences.html" aria-current="page">Compétences</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+                <details class="project-card skill-card">
+                    <summary>
+                        <span class="project-title">Gérer les données</span>
+                        <span class="skill-count"></span>
+                    </summary>
+                    <ul class="skill-list">
+                        <li data-statut="en-cours">Exploiter des données à l'aide d'un langage de requêtes</li>
+                        <li data-statut="en-cours">Développer des fonctionnalités applicatives au sein d'un système de gestion de base de données (relationnel ou non)</li>
+                        <li data-statut="en-cours">Concevoir ou adapter une base de données</li>
+                        <li data-statut="en-cours">Administrer et déployer une base de données</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+    </main>
 
-  <main class="section project-detail">
-    <div class="wrap">
-      <a class="back-link" href="../competences.html">Retour aux compétences</a>
-      <br>
-      <h1>Conception et développement d'applications</h1>
-      <p class="project-stack">Bloc 2 · Option SLAM</p>
-      <p class="skill-intro">Cliquez sur une compétence pour dérouler la liste de ce que je dois savoir faire.</p>
-      <p class="skill-intro legal-block">Ce bloc appartient à l'autre option du BTS SIO, SLAM. Je m'y intéresse en complément de mon option SISR, par exemple avec mon projet personnel <a href="../projet-4.html">USB-Trace</a>.</p>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+            <a class="footer-link" href="../mention-legales.html">Mentions légales et RGPD</a>
+        </div>
+    </footer>
 
-      <!-- POUR CHANGER LE STATUT D'UNE COMPÉTENCE, modifier seulement data-statut sur sa ligne <li> :
-             data-statut="en-cours"  affiche « En cours »
-             data-statut="fait"      affiche « Déjà fait »
-             data-statut="a-venir"   affiche « À venir »
-           Le compteur de chaque bouton se met à jour tout seul. -->
-      <div class="skill-cards">
-
-        <details class="project-card skill-card">
-          <summary>
-            <span class="project-title">Concevoir et développer une solution applicative</span>
-            <span class="skill-count"></span>
-          </summary>
-          <ul class="skill-list">
-            <li data-statut="en-cours">Analyser un besoin exprimé et son contexte juridique</li>
-            <li data-statut="en-cours">Participer à la conception de l'architecture d'une solution applicative</li>
-            <li data-statut="en-cours">Modéliser une solution applicative</li>
-            <li data-statut="en-cours">Exploiter les ressources du cadre applicatif (framework)</li>
-            <li data-statut="en-cours">Identifier, développer, utiliser ou adapter des composants logiciels</li>
-            <li data-statut="en-cours">Exploiter les technologies Web pour mettre en œuvre les échanges entre applications, y compris de mobilité</li>
-            <li data-statut="en-cours">Utiliser des composants d'accès aux données</li>
-            <li data-statut="en-cours">Intégrer en continu les versions d'une solution applicative</li>
-            <li data-statut="en-cours">Réaliser les tests nécessaires à la validation ou à la mise en production d'éléments adaptés ou développés</li>
-            <li data-statut="en-cours">Rédiger des documentations technique et d'utilisation d'une solution applicative</li>
-            <li data-statut="en-cours">Exploiter les fonctionnalités d'un environnement de développement et de tests</li>
-          </ul>
-        </details>
-
-        <details class="project-card skill-card">
-          <summary>
-            <span class="project-title">Assurer la maintenance corrective ou évolutive d'une solution applicative</span>
-            <span class="skill-count"></span>
-          </summary>
-          <ul class="skill-list">
-            <li data-statut="en-cours">Recueillir, analyser et mettre à jour les informations sur une version d'une solution applicative</li>
-            <li data-statut="en-cours">Évaluer la qualité d'une solution applicative</li>
-            <li data-statut="en-cours">Analyser et corriger un dysfonctionnement</li>
-            <li data-statut="en-cours">Mettre à jour des documentations technique et d'utilisation d'une solution applicative</li>
-            <li data-statut="en-cours">Élaborer et réaliser les tests des éléments mis à jour</li>
-          </ul>
-        </details>
-
-        <details class="project-card skill-card">
-          <summary>
-            <span class="project-title">Gérer les données</span>
-            <span class="skill-count"></span>
-          </summary>
-          <ul class="skill-list">
-            <li data-statut="en-cours">Exploiter des données à l'aide d'un langage de requêtes</li>
-            <li data-statut="en-cours">Développer des fonctionnalités applicatives au sein d'un système de gestion de base de données (relationnel ou non)</li>
-            <li data-statut="en-cours">Concevoir ou adapter une base de données</li>
-            <li data-statut="en-cours">Administrer et déployer une base de données</li>
-          </ul>
-        </details>
-
-      </div>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
-      <a class="footer-link" href="../mention-legales.html">Mentions légales et RGPD</a>
-    </div>
-  </footer>
-
-  <script src="../script.js"></script>
+    <script src="../script.js"></script>
 </body>
 </html>
