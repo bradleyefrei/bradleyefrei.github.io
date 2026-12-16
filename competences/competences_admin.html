@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration des systèmes et des réseaux — Bradley Gomis Obega</title>
+  <meta name="description" content="Compétences de Bradley Gomis Obega en BTS SIO : Administration des systèmes et des réseaux.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">Bradley<span class="accent">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav">
+        <a href="../index.html#about">À propos</a>
+        <a href="../index.html#experience">Expérience</a>
+        <a href="../index.html#formations">Formations</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../competences.html" aria-current="page">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section project-detail">
+    <div class="wrap">
+      <a class="back-link" href="../competences.html">Retour aux compétences</a>
+      <br>
+      <h1>Administration des systèmes et des réseaux</h1>
+      <p class="project-stack">Bloc 2 · Option SISR</p>
+      <p class="skill-intro">Cliquez sur une compétence pour dérouler la liste de ce que je dois savoir faire.</p>
+
+      <!-- POUR CHANGER LE STATUT D'UNE COMPÉTENCE, modifier seulement data-statut sur sa ligne <li> :
+             data-statut="en-cours"  affiche « En cours »
+             data-statut="fait"      affiche « Déjà fait »
+             data-statut="a-venir"   affiche « À venir »
+           Le compteur de chaque bouton se met à jour tout seul. -->
+      <div class="skill-cards">
+
+        <details class="project-card skill-card">
+          <summary>
+            <span class="project-title">Concevoir une solution d'infrastructure réseau</span>
+            <span class="skill-count"></span>
+          </summary>
+          <ul class="skill-list">
+            <li data-statut="en-cours">Analyser un besoin exprimé et son contexte juridique</li>
+            <li data-statut="en-cours">Étudier l'impact d'une évolution d'un élément d'infrastructure sur le système informatique</li>
+            <li data-statut="en-cours">Élaborer un dossier de choix d'une solution d'infrastructure et rédiger les spécifications techniques</li>
+            <li data-statut="en-cours">Choisir les éléments nécessaires pour assurer la qualité et la disponibilité d'un service</li>
+            <li data-statut="en-cours">Maquetter et prototyper une solution d'infrastructure permettant d'atteindre la qualité de service attendue</li>
+            <li data-statut="en-cours">Déterminer et préparer les tests nécessaires à la validation de la solution d'infrastructure retenue</li>
+          </ul>
+        </details>
+
+        <details class="project-card skill-card">
+          <summary>
+            <span class="project-title">Installer, tester et déployer une solution d'infrastructure réseau</span>
+            <span class="skill-count"></span>
+          </summary>
+          <ul class="skill-list">
+            <li data-statut="en-cours">Installer et configurer des éléments d'infrastructure</li>
+            <li data-statut="en-cours">Installer et configurer des éléments nécessaires pour assurer la continuité des services</li>
+            <li data-statut="en-cours">Installer et configurer des éléments nécessaires pour assurer la qualité de service</li>
+            <li data-statut="en-cours">Rédiger ou mettre à jour la documentation technique et utilisateur d'une solution d'infrastructure</li>
+            <li data-statut="en-cours">Tester l'intégration et l'acceptation d'une solution d'infrastructure</li>
+            <li data-statut="en-cours">Déployer une solution d'infrastructure</li>
+          </ul>
+        </details>
+
+        <details class="project-card skill-card">
+          <summary>
+            <span class="project-title">Exploiter, dépanner et superviser une solution d'infrastructure réseau</span>
+            <span class="skill-count"></span>
+          </summary>
+          <ul class="skill-list">
+            <li data-statut="en-cours">Administrer sur site et à distance des éléments d'une infrastructure</li>
+            <li data-statut="en-cours">Automatiser des tâches d'administration</li>
+            <li data-statut="en-cours">Gérer des indicateurs et des fichiers d'activité des éléments d'une infrastructure</li>
+            <li data-statut="en-cours">Identifier, qualifier, évaluer et réagir face à un incident ou à un problème</li>
+            <li data-statut="en-cours">Évaluer, maintenir et améliorer la qualité d'un service</li>
+          </ul>
+        </details>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+      <a class="footer-link" href="../mention-legales.html">Mentions légales et RGPD</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -76,55 +76,43 @@ if (copyBtn) copyBtn.addEventListener('click', async () => {
 // =========================================================
 document.getElementById('year').textContent = new Date().getFullYear();
 
-/* =========================================
-   MENTIONS LÉGALES ET RGPD
-========================================= */
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    // Année automatique dans le pied de page
-    const yearElement = document.getElementById("legal-year");
-
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
-
-    // Menu responsive
-    const menuButton = document.querySelector(".legal-menu-toggle");
-    const navigation = document.querySelector(".legal-navigation");
-
-    if (menuButton && navigation) {
-
-        menuButton.addEventListener("click", function () {
-
-            const isOpen = navigation.classList.toggle("is-open");
-
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-
-            menuButton.setAttribute(
-                "aria-label",
-                isOpen ? "Fermer le menu" : "Ouvrir le menu"
-            );
-
-            menuButton.textContent = isOpen ? "✕" : "☰";
-        });
-
-        // Fermeture après sélection d'un lien
-        navigation.querySelectorAll("a").forEach(function (link) {
-
-            link.addEventListener("click", function () {
-
-                navigation.classList.remove("is-open");
-
-                menuButton.setAttribute("aria-expanded", "false");
-                menuButton.setAttribute("aria-label", "Ouvrir le menu");
-
-                menuButton.textContent = "☰";
-
-            });
-
-        });
-
-    }
-
+// =========================================================
+// 4. COMPÉTENCES — compteur « x / y faites » sur chaque bouton déroulant
+// =========================================================
+// Il compte les lignes <li data-statut="fait"> : rien à modifier ici.
+document.querySelectorAll('.skill-card').forEach((card) => {
+  const total = card.querySelectorAll('.skill-list li').length;
+  const done = card.querySelectorAll('.skill-list li[data-statut="fait"]').length;
+  card.querySelector('.skill-count').textContent = `${done} / ${total} faites`;
 });
+
+// =========================================================
+// 5. TABLEAU DE SUIVI — flèches pour défiler à gauche et à droite
+// =========================================================
+const sheetScroll = document.getElementById('sheetScroll');
+const sheetNav = document.getElementById('sheetNav');
+
+// (ce bloc n'existe que sur la page du tableau)
+if (sheetScroll && sheetNav) {
+  const arrows = sheetNav.querySelectorAll('.sheet-arrow');
+
+  const updateArrows = () => {
+    const max = sheetScroll.scrollWidth - sheetScroll.clientWidth;
+    sheetNav.hidden = max <= 1; // tout est visible : pas besoin de flèches
+    arrows[0].disabled = sheetScroll.scrollLeft <= 1;
+    arrows[1].disabled = sheetScroll.scrollLeft >= max - 1;
+  };
+
+  arrows.forEach((arrow) => {
+    arrow.addEventListener('click', () => {
+      sheetScroll.scrollBy({
+        left: Number(arrow.dataset.dir) * sheetScroll.clientWidth * 0.7,
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
+      });
+    });
+  });
+
+  sheetScroll.addEventListener('scroll', updateArrows);
+  window.addEventListener('resize', updateArrows);
+  updateArrows();
+}

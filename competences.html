@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences — Bradley Gomis Obega</title>
+  <meta name="description" content="Compétences de Bradley Gomis Obega, étudiant en BTS SIO option SISR.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Bradley<span class="accent">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav">
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#experience">Expérience</a>
+        <a href="index.html#formations">Formations</a>
+        <a href="projets.html">Projets</a>
+        <a href="competences.html" aria-current="page">Compétences</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section projects-page" data-reveal>
+      <div class="wrap">
+        <a class="back-link" href="index.html">Retour à l'accueil</a>
+
+        <h2>Compétences</h2>
+        <p class="section-intro">
+          Voici les compétences du BTS SIO, classées par matière.
+          Cliquez sur l'une d'elles pour voir la liste détaillée et mon avancement.
+        </p>
+
+        <!-- Chaque carte renvoie vers la page de la matière (dossier "competences"). -->
+        <div class="project-grid">
+
+          <a class="project-card project-link" href="competences/competences_support.html" style="--i:0">
+            <h3 class="project-title">Support et mise à disposition de services informatiques</h3>
+            <p class="project-stack">Bloc 1 · Tronc commun</p>
+            <p class="project-desc">Gérer le patrimoine informatique, répondre aux demandes d'assistance, travailler en mode projet et déployer des services.</p>
+          </a>
+
+          <a class="project-card project-link" href="competences/competences_admin.html" style="--i:1">
+            <h3 class="project-title">Administration des systèmes et des réseaux</h3>
+            <p class="project-stack">Bloc 2 · Option SISR</p>
+            <p class="project-desc">Concevoir, installer, déployer et superviser une solution d'infrastructure réseau. C'est le bloc de mon option.</p>
+          </a>
+
+          <a class="project-card project-link" href="competences/competences_conceptions_appli.html" style="--i:2">
+            <h3 class="project-title">Conception et développement d'applications</h3>
+            <p class="project-stack">Bloc 2 · Option SLAM</p>
+            <p class="project-desc">Concevoir une solution applicative, assurer sa maintenance et gérer les données.</p>
+          </a>
+
+          <a class="project-card project-link" href="competences/competences_cybersecurite.html" style="--i:3">
+            <h3 class="project-title">Cybersécurité des services informatiques</h3>
+            <p class="project-stack">Bloc 3 · Tronc commun et option SISR</p>
+            <p class="project-desc">Protéger les données, sécuriser les équipements et défendre l'infrastructure contre les cyberattaques.</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-reveal>
+      <div class="wrap">
+        <h2>Langages, outils et langues</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Développement</h3>
+            <p>Programmation d'applications avec LiveCode (cours en ligne et en visio)</p>
+            <p>Langages : Python, JavaScript, un peu de C++, HTML et CSS</p>
+          </div>
+          <div class="skill-group">
+            <h3>Outils</h3>
+            <p>Pack Office, GitHub, Cisco Packet Tracer, Active Directory, Jira, VMware, GLPI et ServiceNow</p>
+          </div>
+          <div class="skill-group">
+            <h3>Langues</h3>
+            <p>Français (natif)<br>Anglais (intermédiaire)<br>Espagnol (intermédiaire)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Bradley Gomis Obega — Site codé à la main en HTML, CSS et JavaScript.</p>
+      <a class="footer-link" href="mention-legales.html">Mentions légales et RGPD</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
