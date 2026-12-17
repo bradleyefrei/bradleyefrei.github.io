@@ -65,3 +65,38 @@ if (tableau) {
     window.addEventListener('resize', afficherFleches);
     afficherFleches();
 }
+
+// Page compétences : filtres par statut
+const puces = document.querySelectorAll('.chip');
+const competences = document.querySelectorAll('.skill');
+puces.forEach(function (puce) {
+    const filtre = puce.dataset.filtre;
+    const nombre = filtre === 'toutes' ? competences.length : document.querySelectorAll('.skill[data-statut="' + filtre + '"]').length;
+    puce.textContent += ' (' + nombre + ')';
+    puce.addEventListener('click', function () {
+        puces.forEach(function (p) { p.classList.remove('active'); });
+        puce.classList.add('active');
+        competences.forEach(function (c) {
+            c.hidden = filtre !== 'toutes' && c.dataset.statut !== filtre;
+        });
+    });
+});
+
+// Page compétences : fenêtre de détail
+const fenetre = document.getElementById('fenetre');
+if (fenetre) {
+    competences.forEach(function (c) {
+        c.querySelector('.skill-btn').addEventListener('click', function () {
+            document.getElementById('fenetre-code').textContent = c.querySelector('.skill-code').textContent + ' · ' + c.querySelector('.skill-group-name').textContent;
+            document.getElementById('fenetre-titre').textContent = c.querySelector('.skill-name').textContent;
+            document.getElementById('fenetre-contenu').innerHTML = c.querySelector('.skill-detail').innerHTML;
+            fenetre.showModal();
+        });
+    });
+    document.getElementById('fermer').addEventListener('click', function () { fenetre.close(); });
+    fenetre.addEventListener('click', function (e) {
+        // clic en dehors du cadre = fermer
+        const cadre = fenetre.getBoundingClientRect();
+        if (e.clientX < cadre.left || e.clientX > cadre.right || e.clientY < cadre.top || e.clientY > cadre.bottom) fenetre.close();
+    });
+}
